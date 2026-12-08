@@ -1,359 +1,11 @@
 {
   "last_alert": {
-    "ts_iso": "2026-11-16T08:02:18.416Z",
-    "thb_sell": 61950,
-    "xau": 3859.149902,
-    "note": "Thai gold +250 THB from last alert (61,700 -> 61,950), spot bounced 3838 -> 3859 off year low"
+    "ts_iso": "2026-12-08T02:19:09.561Z",
+    "thb_sell": 60700,
+    "xau": 3785.290039,
+    "note": "push sent: Thai gold moved +1,800 THB from the last alert (threshold 250) · Spot moved +3.71% from the last alert (threshold 1.5%)"
   },
   "history": [
-    {
-      "ts_iso": "2026-09-24T06:02:21.249Z",
-      "thb_sell": 67750,
-      "xau": 4279.4,
-      "note": "ดอลลาร์แข็ง + เฟด hawkish กดทองต่อ รอ Core PCE พรุ่งนี้"
-    },
-    {
-      "ts_iso": "2026-09-24T09:32:57.312Z",
-      "thb_sell": 67600,
-      "xau": 4258.700195,
-      "note": "Alert sent: Thai gold -150 THB, hawkish Fed comments + dollar strength, morning wait call held ahead of Core PCE"
-    },
-    {
-      "ts_iso": "2026-09-25T03:02:34.125Z",
-      "thb_sell": 67850,
-      "xau": 4284.399902,
-      "note": "Thai gold +250 THB / XAU +0.6% bounce off Thursday's stronger-dollar dip, still inside $4,240-4,320 range awaiting Core PCE"
-    },
-    {
-      "ts_iso": "2026-09-25T04:32:06.403Z",
-      "thb_sell": 67650,
-      "xau": 4272.299805,
-      "note": "ทองไทยลง 200 บาท ดอลลาร์แข็ง ท่าทีเฟด hawkish ก่อน Core PCE"
-    },
-    {
-      "ts_iso": "2026-09-25T09:33:02.386Z",
-      "thb_sell": 67800,
-      "xau": 4290.8,
-      "note": "alert: THB +150 vs ref, bounce within $4,240-4,320 range, wait call unchanged"
-    },
-    {
-      "ts_iso": "2026-09-28T01:32:43.278Z",
-      "thb_sell": 67850,
-      "xau": 4219.700195,
-      "note": "alert: Spot -1.66% vs last alert (Fed hike odds up, dollar strong); Thai bar lagged, +50 only"
-    },
-    {
-      "ts_iso": "2026-09-28T02:33:23.670Z",
-      "thb_sell": 67000,
-      "xau": 4217.399902,
-      "note": "Fed hawkish + strong USD, gold broke $4,200 support overnight; Thai bar sell caught down 850 THB in round 1"
-    },
-    {
-      "ts_iso": "2026-09-28T03:02:38.286Z",
-      "thb_sell": 66850,
-      "xau": 4197.6,
-      "note": "ทองหลุดต่ำกว่าแนวรับ $4,200 ดอลลาร์แข็ง yield พุ่ง รอ Core PCE พุธนี้"
-    },
-    {
-      "ts_iso": "2026-09-28T06:02:29.296Z",
-      "thb_sell": 66650,
-      "xau": 4182.2,
-      "note": "ทองไทยลง 200 บาท จาก 66,850 มาที่ 66,650 ตามทองโลกหลุดแนวรับ 4,200 เพราะดอลลาร์แข็งก่อน Fed hike/Core PCE"
-    },
-    {
-      "ts_iso": "2026-09-28T07:02:34.400Z",
-      "thb_sell": 66400,
-      "xau": 4165.299805,
-      "note": "Fed hawkish outlook + Hormuz tension, broke $4,200 support"
-    },
-    {
-      "ts_iso": "2026-09-28T08:02:34.166Z",
-      "thb_sell": 66150,
-      "xau": 4155.7,
-      "note": "ทองหลุดแนวรับ 4200/67350 ตลาดกลัวเฟดขึ้นดอกเบี้ย"
-    },
-    {
-      "ts_iso": "2026-09-28T09:32:10.642Z",
-      "thb_sell": 66000,
-      "xau": 4145.799805,
-      "note": "หลุดแนวรับ 4200 ตามคาด - ดอลลาร์แข็ง/เฟดคาดขึ้นดอกเบี้ยต่อ/ตึงเครียดอิหร่าน"
-    },
-    {
-      "ts_iso": "2026-09-28T10:02:50.791Z",
-      "thb_sell": 66150,
-      "xau": 4156.5,
-      "note": "ทองแท่งขึ้น 150 บาทจากจุดเตือนก่อนหน้า มุมมองยังรอ หลุดแนวรับ 4200 ไปแรงแล้ว เด้งเล็กน้อยยังไม่ยืนยันกลับตัว"
-    },
-    {
-      "ts_iso": "2026-09-29T02:32:56.382Z",
-      "thb_sell": 65850,
-      "xau": 4134.299805,
-      "note": "ทองไทยลง 300 บาท สอดคล้อง Gold Spot อ่อนตัวจากดอลลาร์แข็ง/คาดเฟดขึ้นดอกเบี้ย รอ Core PCE พุธนี้"
-    },
-    {
-      "ts_iso": "2026-09-29T10:32:50.319Z",
-      "thb_sell": 66000,
-      "xau": 4149.100098,
-      "note": "Fed hawkish + geopolitical bounce (Iran/Hormuz), rebound off ,123 7-week low, still waiting on Core PCE Wed"
-    },
-    {
-      "ts_iso": "2026-10-20T07:16:33.789Z",
-      "thb_sell": 66000,
-      "xau": 4149,
-      "note": "test baseline"
-    },
-    {
-      "ts_iso": "2026-10-20T07:16:49.202Z",
-      "thb_sell": 66100,
-      "xau": 4149,
-      "note": "test baseline"
-    },
-    {
-      "ts_iso": "2026-10-20T07:16:50.851Z",
-      "thb_sell": 65750,
-      "xau": 4129.700195,
-      "note": "push sent: Thai gold moved -350 THB from the last alert (threshold 150)"
-    },
-    {
-      "ts_iso": "2026-10-20T10:01:45.346Z",
-      "thb_sell": 65600,
-      "xau": 4114,
-      "note": "Thai bar -150 from last alert (65,750 -> 65,600), round 21 16:52; yields 5.14% + oil; call still wait"
-    },
-    {
-      "ts_iso": "2026-10-22T03:32:16.772Z",
-      "thb_sell": 65350,
-      "xau": 4097.8,
-      "note": "Thai bar -250 from last alert (65600->65350), round 4 10:27; call still wait"
-    },
-    {
-      "ts_iso": "2026-10-22T06:01:38.971Z",
-      "thb_sell": 65150,
-      "xau": 4085.4,
-      "note": "Thai bar -200 from last alert (round 9, 12:57); Fed Dec hike bets; call stays wait"
-    },
-    {
-      "ts_iso": "2026-10-22T07:00:05.589Z",
-      "thb_sell": 65450,
-      "xau": 4095.100098,
-      "note": "push sent: Thai gold moved +300 THB from the last alert (threshold 150)"
-    },
-    {
-      "ts_iso": "2026-10-22T07:02:39.166Z",
-      "thb_sell": 65450,
-      "xau": 4095.1,
-      "note": "Thai bar +300 from last alert (round 14, 13:20); technical bounce off 4085 support, no fresh driver; call stays wait"
-    },
-    {
-      "ts_iso": "2026-10-22T08:01:45.377Z",
-      "thb_sell": 65250,
-      "xau": 4086.9,
-      "note": "Thai bar -200 from last alert (65,450→65,250, round 19 14:50); oil >$110 on Houthi strike near Shaybah, Fed hike fears; call still wait"
-    },
-    {
-      "ts_iso": "2026-10-26T07:11:05.809Z",
-      "thb_sell": 64150,
-      "xau": 4008.5,
-      "note": "push sent: Thai gold moved -1,100 THB from the last alert (threshold 150) · Spot moved -1.92% from the last alert (threshold 1.5%)"
-    },
-    {
-      "ts_iso": "2026-10-26T07:13:00.600Z",
-      "thb_sell": 64150,
-      "xau": 4008.5,
-      "note": "alert email sent: Thai -1,100 THB, spot -1.92% from 22 Oct alert; broke $4,070 support, at $4,000"
-    },
-    {
-      "ts_iso": "2026-10-26T09:01:40.984Z",
-      "thb_sell": 64300,
-      "xau": 4018.6,
-      "note": "Thai bar +150 from last alert (64,150 -> 64,300); call still wait ahead of Fed 28 Oct"
-    },
-    {
-      "ts_iso": "2026-10-27T02:59:11.624Z",
-      "thb_sell": 64100,
-      "xau": 4010.2,
-      "note": "Thai bar -200 from last alert (64300->64100), dollar firm ahead of Fed"
-    },
-    {
-      "ts_iso": "2026-10-27T04:29:26.865Z",
-      "thb_sell": 64250,
-      "xau": 4022.1,
-      "note": "Thai bar +150 from 09:58 alert (round 5, 11:21) - bounce off $4,000 on softer oil / Iran de-escalation hopes; call stays wait ahead of FOMC"
-    },
-    {
-      "ts_iso": "2026-10-27T05:29:18.665Z",
-      "thb_sell": 64050,
-      "xau": 4008.3,
-      "note": "Thai bar -200 THB from last alert (64250); call wait ahead of Fed"
-    },
-    {
-      "ts_iso": "2026-10-27T08:59:35.263Z",
-      "thb_sell": 63900,
-      "xau": 3994,
-      "note": "Thai bar -150 from last alert (64050->63900), spot below $4,000 ahead of Fed decision"
-    },
-    {
-      "ts_iso": "2026-10-27T15:27:45.808Z",
-      "thb_sell": 64000,
-      "xau": 4058.399902,
-      "note": "push sent: Spot moved +1.61% from the last alert (threshold 1.5%)"
-    },
-    {
-      "ts_iso": "2026-10-27T15:29:42.429Z",
-      "thb_sell": 64000,
-      "xau": 4058.4,
-      "note": "email sent: Spot +1.61% from last alert (3994 -> 4058), call wait ahead of Fed"
-    },
-    {
-      "ts_iso": "2026-10-28T02:30:03.430Z",
-      "thb_sell": 64850,
-      "xau": 4046.800049,
-      "note": "push sent: Thai gold moved +850 THB from the last alert (threshold 150)"
-    },
-    {
-      "ts_iso": "2026-10-28T02:31:37.438Z",
-      "thb_sell": 64850,
-      "xau": 4046.8,
-      "note": "Thai bar +850 THB catch-up to spot rebound; call still wait ahead of Fed"
-    },
-    {
-      "ts_iso": "2026-10-28T05:32:01.305Z",
-      "thb_sell": 64700,
-      "xau": 4035,
-      "note": "Thai bar -150 from 64850 (round 5, 12:01); USD 2-wk high + 10y ~5% ahead of FOMC; call stays wait"
-    },
-    {
-      "ts_iso": "2026-10-28T07:01:41.841Z",
-      "thb_sell": 64550,
-      "xau": 4031.6,
-      "note": "Thai bar -150 from 64700 alert (round 7, 13:55); oil/dollar/yields before Fed; call still wait"
-    },
-    {
-      "ts_iso": "2026-10-28T08:31:23.798Z",
-      "thb_sell": 64700,
-      "xau": 4051.1,
-      "note": "+150 THB from last alert; oil eased before Fed, call still wait"
-    },
-    {
-      "ts_iso": "2026-10-29T06:01:52.908Z",
-      "thb_sell": 64500,
-      "xau": 4025.4,
-      "note": "Thai bar -200 from last alert (round 3, 12:47); Fed hawkish hold, PCE tonight; call still wait"
-    },
-    {
-      "ts_iso": "2026-10-30T02:30:03.654Z",
-      "thb_sell": 64000,
-      "xau": 4006.199951,
-      "note": "push sent: Thai gold moved -500 THB from the last alert (threshold 150)"
-    },
-    {
-      "ts_iso": "2026-10-30T02:32:19.620Z",
-      "thb_sell": 64000,
-      "xau": 4006.2,
-      "note": "email alert: Thai bar -500 THB to 64,000 (Fed Dec hike bets, strong US GDP); call wait"
-    },
-    {
-      "ts_iso": "2026-10-30T04:01:42.768Z",
-      "thb_sell": 63800,
-      "xau": 3995.3,
-      "note": "Thai bar -200 from last alert, broke morning support 63,900; Fed hike bets"
-    },
-    {
-      "ts_iso": "2026-10-30T07:01:58.100Z",
-      "thb_sell": 63650,
-      "xau": 3983.1,
-      "note": "Thai bar -150 from last alert (63800->63650); spot $3983 at bottom of support zone, Fed Dec hike bets"
-    },
-    {
-      "ts_iso": "2026-10-30T08:01:42.572Z",
-      "thb_sell": 63400,
-      "xau": 3973.9,
-      "note": "Thai bar -250 from last alert (63,650->63,400), spot broke $3,975 support on Fed Dec hike bets"
-    },
-    {
-      "ts_iso": "2026-10-30T08:30:04.975Z",
-      "thb_sell": 63550,
-      "xau": 3987.399902,
-      "note": "push sent: Thai gold moved +150 THB from the last alert (threshold 150) · Cumulative -450 THB since the last push (threshold 300)",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-10-30T08:31:27.747Z",
-      "thb_sell": 63550,
-      "xau": 3987.4,
-      "note": "bounce +150 off $3,975 support, round 24 15:14; call still wait",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-10-30T09:01:30.059Z",
-      "thb_sell": 63750,
-      "xau": 3999.1,
-      "note": "+200 THB from last alert, spot back near $4,000, call still wait",
-      "pushed": false
-    },
-    {
-      "ts_iso": "2026-10-30T14:00:04.476Z",
-      "thb_sell": 63750,
-      "xau": 3924.899902,
-      "note": "push sent: Spot moved -1.86% from the last alert (threshold 1.5%) · Cumulative +200 THB since the last push (threshold 300)",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-10-30T14:01:43.021Z",
-      "thb_sell": 63750,
-      "xau": 3924.9,
-      "note": "email sent: Spot -1.86% (3999->3925) broke $3,940 on hot PCE / Fed Dec hike bets; Thai 63,750 lagging (round 27 15:49); call stays wait",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-10-31T02:30:02.734Z",
-      "thb_sell": 62200,
-      "xau": 3876.399902,
-      "note": "push sent: Thai gold moved -1,550 THB from the last alert (threshold 150)",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-10-31T02:31:30.900Z",
-      "thb_sell": 62200,
-      "xau": 3876.399902,
-      "note": "email+push: Thai gold -1,550 THB from last alert (63,750 -> 62,200), round 1 09:12",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-11-02T02:30:07.357Z",
-      "thb_sell": 62600,
-      "xau": 3912.600098,
-      "note": "push sent: Thai gold moved +400 THB from the last alert (threshold 250)",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-11-02T02:32:18.172Z",
-      "thb_sell": 62600,
-      "xau": 3912.600098,
-      "note": "email: Thai gold +400 THB from last alert (threshold 250); call still wait",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-11-03T02:30:03.260Z",
-      "thb_sell": 63050,
-      "xau": 3947.699951,
-      "note": "push sent: Thai gold moved +450 THB from the last alert (threshold 250)",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-11-03T02:31:34.598Z",
-      "thb_sell": 63050,
-      "xau": 3947.7,
-      "note": "email: Thai bar +450 THB (62,600->63,050) round 1 09:02, catch-up to oil-driven overnight bounce; call still wait",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-11-03T04:00:03.785Z",
-      "thb_sell": 62750,
-      "xau": 3927.399902,
-      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
-      "pushed": true
-    },
     {
       "ts_iso": "2026-11-03T04:01:49.606Z",
       "thb_sell": 62750,
@@ -661,12 +313,404 @@
       "xau": 3859.149902,
       "note": "Thai gold +250 THB from last alert (61,700 -> 61,950), spot bounced 3838 -> 3859 off year low",
       "pushed": false
+    },
+    {
+      "ts_iso": "2026-11-16T08:30:07.000Z",
+      "thb_sell": 62050,
+      "xau": 3859.050049,
+      "note": "push sent: Cumulative +350 THB since the last push (threshold 300) · Below threshold - Thai gold +100 THB / Spot -0.00% -> stay silent, send nothing",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-18T02:36:53.022Z",
+      "thb_sell": 61150,
+      "xau": 3805.399902,
+      "note": "push sent: Thai gold moved -900 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-18T04:06:48.192Z",
+      "thb_sell": 60900,
+      "xau": 3789.75,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-18T08:36:48.192Z",
+      "thb_sell": 60650,
+      "xau": 3772.419922,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-19T02:30:03.894Z",
+      "thb_sell": 60350,
+      "xau": 3747.699951,
+      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-19T03:00:23.276Z",
+      "thb_sell": 60050,
+      "xau": 3726.02002,
+      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-20T01:30:12.345Z",
+      "thb_sell": 59900,
+      "xau": 3576.620117,
+      "note": "push sent: Spot moved -4.01% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-20T02:30:07.415Z",
+      "thb_sell": 57050,
+      "xau": 3534.5,
+      "note": "push sent: Thai gold moved -2,850 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-20T03:30:08.379Z",
+      "thb_sell": 56800,
+      "xau": 3527.100098,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-20T04:00:10.291Z",
+      "thb_sell": 57200,
+      "xau": 3550.899902,
+      "note": "push sent: Thai gold moved +400 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-20T05:00:05.717Z",
+      "thb_sell": 56950,
+      "xau": 3536.850098,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-20T06:30:04.313Z",
+      "thb_sell": 57300,
+      "xau": 3554.050049,
+      "note": "push sent: Thai gold moved +350 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-20T08:30:04.833Z",
+      "thb_sell": 57600,
+      "xau": 3584.469971,
+      "note": "push sent: Thai gold moved +300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-21T02:30:04.112Z",
+      "thb_sell": 57150,
+      "xau": 3539,
+      "note": "push sent: Thai gold moved -450 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-23T01:30:07.090Z",
+      "thb_sell": 57150,
+      "xau": 3615.199951,
+      "note": "push sent: Spot moved +2.15% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-23T02:30:07.509Z",
+      "thb_sell": 57800,
+      "xau": 3584.699951,
+      "note": "push sent: Thai gold moved +650 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-23T04:00:08.012Z",
+      "thb_sell": 58050,
+      "xau": 3607.5,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-23T06:00:10.847Z",
+      "thb_sell": 58300,
+      "xau": 3621.399902,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-23T07:30:07.294Z",
+      "thb_sell": 58550,
+      "xau": 3631.149902,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-23T08:30:07.716Z",
+      "thb_sell": 58200,
+      "xau": 3603.550049,
+      "note": "push sent: Thai gold moved -350 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-23T14:30:07.913Z",
+      "thb_sell": 58350,
+      "xau": 3686.350098,
+      "note": "push sent: Spot moved +2.30% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-24T02:30:04.107Z",
+      "thb_sell": 58900,
+      "xau": 3651.699951,
+      "note": "push sent: Thai gold moved +550 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-24T03:00:06.834Z",
+      "thb_sell": 58650,
+      "xau": 3640.399902,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-24T06:00:09.072Z",
+      "thb_sell": 58400,
+      "xau": 3631.800049,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-24T08:30:08.485Z",
+      "thb_sell": 58100,
+      "xau": 3610.199951,
+      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-25T01:30:03.531Z",
+      "thb_sell": 58200,
+      "xau": 3541.300049,
+      "note": "push sent: Spot moved -1.91% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-25T02:30:04.006Z",
+      "thb_sell": 57350,
+      "xau": 3561.600098,
+      "note": "push sent: Thai gold moved -850 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-25T06:00:04.303Z",
+      "thb_sell": 57000,
+      "xau": 3525.399902,
+      "note": "push sent: Thai gold moved -350 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-25T15:00:05.235Z",
+      "thb_sell": 57200,
+      "xau": 3458.600098,
+      "note": "push sent: Spot moved -1.89% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-26T01:30:06.845Z",
+      "thb_sell": 57200,
+      "xau": 3570.399902,
+      "note": "push sent: Spot moved +3.23% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-26T02:30:03.853Z",
+      "thb_sell": 57750,
+      "xau": 3582.350098,
+      "note": "push sent: Thai gold moved +550 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-27T02:30:04.051Z",
+      "thb_sell": 58200,
+      "xau": 3611.800049,
+      "note": "push sent: Thai gold moved +450 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-27T03:30:04.569Z",
+      "thb_sell": 58550,
+      "xau": 3625.600098,
+      "note": "push sent: Thai gold moved +350 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-27T08:00:04.885Z",
+      "thb_sell": 58800,
+      "xau": 3663.800049,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-27T09:30:04.835Z",
+      "thb_sell": 59050,
+      "xau": 3678.399902,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-28T02:30:04.296Z",
+      "thb_sell": 58750,
+      "xau": 3650,
+      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-30T01:30:03.306Z",
+      "thb_sell": 58800,
+      "xau": 3718.949951,
+      "note": "push sent: Spot moved +1.89% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-30T03:30:04.951Z",
+      "thb_sell": 59050,
+      "xau": 3696.449951,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-11-30T05:30:04.401Z",
+      "thb_sell": 58800,
+      "xau": 3690.300049,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-01T01:30:03.956Z",
+      "thb_sell": 58650,
+      "xau": 3628,
+      "note": "push sent: Spot moved -1.69% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-01T02:30:10.641Z",
+      "thb_sell": 57900,
+      "xau": 3628.100098,
+      "note": "push sent: Thai gold moved -750 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-01T04:00:07.522Z",
+      "thb_sell": 58250,
+      "xau": 3654.850098,
+      "note": "push sent: Thai gold moved +350 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-01T08:00:04.969Z",
+      "thb_sell": 58500,
+      "xau": 3673.149902,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-02T01:30:04.101Z",
+      "thb_sell": 58550,
+      "xau": 3587.669922,
+      "note": "push sent: Spot moved -2.33% from the last alert (threshold 1.5%)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-02T02:30:03.676Z",
+      "thb_sell": 57650,
+      "xau": 3581.320068,
+      "note": "push sent: Thai gold moved -900 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-02T04:30:04.086Z",
+      "thb_sell": 57900,
+      "xau": 3598.310059,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-02T07:00:05.561Z",
+      "thb_sell": 58150,
+      "xau": 3611.620117,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-02T09:00:05.452Z",
+      "thb_sell": 58450,
+      "xau": 3619.649902,
+      "note": "push sent: Thai gold moved +300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-03T02:30:04.563Z",
+      "thb_sell": 58950,
+      "xau": 3663.530029,
+      "note": "push sent: Thai gold moved +500 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-03T07:00:04.242Z",
+      "thb_sell": 59200,
+      "xau": 3681.179932,
+      "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-03T08:00:04.740Z",
+      "thb_sell": 58900,
+      "xau": 3661.22998,
+      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-03T10:00:04.825Z",
+      "thb_sell": 59200,
+      "xau": 3699.98999,
+      "note": "push sent: Thai gold moved +300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-03T10:30:04.942Z",
+      "thb_sell": 59550,
+      "xau": 3715.370117,
+      "note": "push sent: Thai gold moved +350 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-04T05:00:03.400Z",
+      "thb_sell": 59250,
+      "xau": 3674.649902,
+      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-04T06:00:03.974Z",
+      "thb_sell": 58900,
+      "xau": 3649.919922,
+      "note": "push sent: Thai gold moved -350 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-08T02:19:09.561Z",
+      "thb_sell": 60700,
+      "xau": 3785.290039,
+      "note": "push sent: Thai gold moved +1,800 THB from the last alert (threshold 250) · Spot moved +3.71% from the last alert (threshold 1.5%)",
+      "pushed": true
     }
   ],
   "last_push": {
-    "ts_iso": "2026-11-16T06:02:14.087Z",
-    "thb_sell": 61700,
-    "xau": 3838.120117,
-    "note": "email: Thai bar -450 THB (62,150->61,700) round 22 12:57, spot $3,838 broke $3,852 invalidation on Dec Fed hike bets + 19-month USD high; call flipped buy -> sell, wrong above $3,870"
+    "ts_iso": "2026-12-08T02:19:09.561Z",
+    "thb_sell": 60700,
+    "xau": 3785.290039,
+    "note": "push sent: Thai gold moved +1,800 THB from the last alert (threshold 250) · Spot moved +3.71% from the last alert (threshold 1.5%)"
   }
 }
