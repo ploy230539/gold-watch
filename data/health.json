@@ -1,11 +1,11 @@
 {
-  "last_success_iso": "2026-12-08T02:19:28.174Z",
+  "last_success_iso": "2026-12-09T01:00:16.803Z",
   "last_failure_iso": "2026-11-20T02:01:24.073Z",
   "last_error": null,
   "consecutive_failures": 0,
   "last_notified_stale_iso": null,
   "send": {
-    "last_ok_iso": "2026-12-08T02:19:09.562Z",
+    "last_ok_iso": "2026-12-08T02:22:58.895Z",
     "last_fail_iso": "2026-12-08T02:16:40.350Z",
     "consecutive_failures": 0,
     "last_error": null,
