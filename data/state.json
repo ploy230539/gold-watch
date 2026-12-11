@@ -1,32 +1,11 @@
 {
   "last_alert": {
-    "ts_iso": "2026-12-09T09:30:04.094Z",
-    "thb_sell": 60750,
-    "xau": 3780.959961,
-    "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)"
+    "ts_iso": "2026-12-10T06:30:04.630Z",
+    "thb_sell": 60500,
+    "xau": 3777.169922,
+    "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)"
   },
   "history": [
-    {
-      "ts_iso": "2026-11-03T14:00:08.997Z",
-      "thb_sell": 62500,
-      "xau": 3965.100098,
-      "note": "push sent: Spot moved +1.53% from the last alert (threshold 1.5%) · Cumulative +50 THB since the last push (threshold 300)",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-11-03T14:02:13.202Z",
-      "thb_sell": 62500,
-      "xau": 3965.1,
-      "note": "email: Spot +1.53% (3905->3965) bounce off $3,900, no clear fresh driver; Thai 62,500 lagging (round 22 16:39, premium -1.28%); call still wait",
-      "pushed": true
-    },
-    {
-      "ts_iso": "2026-11-04T02:30:06.631Z",
-      "thb_sell": 62950,
-      "xau": 3939.199951,
-      "note": "push sent: Thai gold moved +450 THB from the last alert (threshold 250)",
-      "pushed": true
-    },
     {
       "ts_iso": "2026-11-04T02:31:41.880Z",
       "thb_sell": 62950,
@@ -705,12 +684,33 @@
       "xau": 3780.959961,
       "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)",
       "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-10T02:30:04.185Z",
+      "thb_sell": 60450,
+      "xau": 3765.399902,
+      "note": "push sent: Thai gold moved -300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-10T03:00:04.789Z",
+      "thb_sell": 60750,
+      "xau": 3786.199951,
+      "note": "push sent: Thai gold moved +300 THB from the last alert (threshold 250)",
+      "pushed": true
+    },
+    {
+      "ts_iso": "2026-12-10T06:30:04.630Z",
+      "thb_sell": 60500,
+      "xau": 3777.169922,
+      "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)",
+      "pushed": true
     }
   ],
   "last_push": {
-    "ts_iso": "2026-12-09T09:30:04.094Z",
-    "thb_sell": 60750,
-    "xau": 3780.959961,
-    "note": "push sent: Thai gold moved +250 THB from the last alert (threshold 250)"
+    "ts_iso": "2026-12-10T06:30:04.630Z",
+    "thb_sell": 60500,
+    "xau": 3777.169922,
+    "note": "push sent: Thai gold moved -250 THB from the last alert (threshold 250)"
   }
 }

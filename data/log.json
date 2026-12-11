@@ -766,6 +766,23 @@
       "actual_result": null,
       "actual_due_iso": "2026-12-15",
       "actual_due_display": "15 ธ.ค. 69"
+    },
+    {
+      "date_display": "11 ธ.ค. 69",
+      "date_iso": "2026-12-11",
+      "spot": 3682.17,
+      "thb_sell": 60550,
+      "call": "wait",
+      "call_reason": "ทองโลกหลุด $3,700 ราคาไทยยังเป็นของเมื่อวานแพงเกิน รอรอบเช้าปรับลงก่อน เข้าเมื่อยืน $3,750 ได้",
+      "resistance_usd": 3750,
+      "resistance_thb": 60050,
+      "support_usd_low": 3630,
+      "support_usd_high": 3680,
+      "support_thb": 58150,
+      "invalid_note": "มุมมองนี้ผิดถ้า Spot เด้งกลับขึ้นไปยืนเหนือ $3,750 ได้ (ทองแท่งราว ฿60,050) แปลว่าการขายรอบนี้เป็นแค่การตกใจ รอต่อจะพลาดรอบเด้ง / ถ้าหลุด $3,630 (ราว ฿58,150) แปลว่าขาลงยังไม่จบ รอต่อได้",
+      "actual_result": null,
+      "actual_due_iso": "2026-12-16",
+      "actual_due_display": "16 ธ.ค. 69"
     }
   ]
 }
