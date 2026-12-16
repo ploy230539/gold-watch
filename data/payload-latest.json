@@ -1,114 +1,109 @@
 {
-  "stamp": "อัปเดต 15 ธ.ค. 69 · 08:00 น.",
-  "lede_h1": "ทองยังค้างใต้ $3,700 หลัง Fed ขึ้นดอกเบี้ย สัปดาห์นี้ธนาคารกลางอีก 3 แห่งจ่อขึ้นตาม",
-  "lede_p": "Gold Spot อยู่ราว $3,680 ยังเด้งกลับเหนือ $3,700 ไม่ได้ตั้งแต่ Fed ขึ้นดอกเบี้ยเมื่อ 9 ธ.ค. และส่งสัญญาณว่าจะขึ้นต่อในปี 2570 ทองแท่งไทยปิดเมื่อวานที่ 59,550 บาท ลง 450 บาทระหว่างวัน ราคาไทยเกาะทองโลกปกติ (พรีเมียม +0.44%) และวันนี้สมาคมยังไม่ประกาศรอบใหม่",
+  "stamp": "อัปเดต 16 ธ.ค. 69 · 08:00 น.",
+  "lede_h1": "ทองยืนแถว $3,700 ได้อีกวัน แต่ตลาดยังไม่กล้าเลือกทาง ก่อนธนาคารกลางใหญ่ 3 แห่งตัดสินดอกเบี้ยวันพฤหัสฯ",
+  "lede_p": "Gold Spot อยู่ที่ราว $3,700 ขึ้น 0.5% จากเช้าเมื่อวาน หลังหลุดใต้ $3,700 ช่วงสั้นๆ แล้วเด้งกลับ ทองแท่งไทยแทบไม่ขยับ (+50 บาท) เพราะเงินบาทแข็งขึ้นเล็กน้อยกินส่วนที่ทองโลกขึ้นไป ราคาไทยตอนนี้เกาะทองโลกปกติ (พรีเมียม +0.26%) ยังไม่มีสัญญาณซื้อชัด",
   "spot": {
-    "value": 3680.43,
-    "delta_pct": -0.15,
-    "sub": "gold-api.com · เก็บ 08:00 น. (เวลาไทย) · เทียบ 22:00 น. เมื่อวาน"
+    "value": 3700.05,
+    "delta_pct": 0.53,
+    "sub": "gold-api.com · เก็บ 08:00 น. (เวลาไทย) · เทียบเช้าเมื่อวาน $3,680"
   },
   "thb_bar": {
-    "sell": 59550,
-    "buy": 59350,
-    "delta": -200,
-    "sub": "สมาคมค้าทองคำ ประกาศ 14 ธ.ค. 17:28 น. (ครั้งที่ 18) · เทียบปิดวันศุกร์ 59,750"
+    "sell": 59600,
+    "buy": 59400,
+    "delta": 50,
+    "sub": "สมาคมค้าทองคำ ประกาศ 15 ธ.ค. 16:49 น. (ครั้งที่ 15) · รอบแรกวันนี้ยังไม่ออก"
   },
   "thb_orn": {
-    "sell": 60350,
-    "delta": null
+    "sell": 60400,
+    "delta": 50
   },
   "fx": {
-    "value": 34.06,
-    "delta_pct": 0.29,
-    "sub": "อ้างอิง ECB (Frankfurter) · 14 ธ.ค. 69"
+    "value": 33.97,
+    "delta_pct": -0.26,
+    "sub": "อ้างอิง ECB (Frankfurter) · 15 ธ.ค. 69"
   },
   "levels": {
     "resistance_usd": 3750,
-    "resistance_thb": 60650,
-    "support_usd_low": 3590,
-    "support_usd_high": 3627,
-    "support_thb": 58700
+    "resistance_thb": 60400,
+    "support_usd_low": 3630,
+    "support_usd_high": 3668,
+    "support_thb": 58450
   },
-  "rsi": null,
-  "read_text": "มุมมองคือ รอ ทองโลกยังเป็นขาลงหลัง Fed ขึ้นดอกเบี้ยและบอกว่าจะขึ้นต่อ สัปดาห์นี้มีทั้ง PPI ยอดค้าปลีกสหรัฐ และธนาคารกลางยุโรป อังกฤษ ญี่ปุ่น ที่คาดว่าจะขึ้นดอกเบี้ยพร้อมกัน แรงกดยังไม่หมด จุดที่น่าสนใจกว่าคือโซนแนวรับ $3,590–3,627 (ทองแท่งราว 58,100–58,700) ถ้ายืนได้หลังข่าวธนาคารกลางวันพฤหัสฯ ค่อยพิจารณาทยอยเข้า ค่าเงินบาทที่อ่อนลงเล็กน้อยช่วยพยุงราคาไทยไว้บางส่วน แต่ยังไม่พอจะเปลี่ยนภาพ",
-  "invalid_text": "มุมมองนี้ผิดถ้า Spot กลับขึ้นไปยืนเหนือ $3,750 ได้ (ทองแท่งราว 60,650) แปลว่าการขายหลัง Fed จบแล้ว รอต่อจะพลาดรอบเด้ง / ถ้าหลุด $3,590 (ราว 58,100) แปลว่าขาลงยังไม่จบ ยังรอได้ แต่แนวรับถัดไปยังไม่ชัด",
+  "rsi": 47,
+  "read_text": "รอ ยังไม่ใช่จังหวะเข้า ทองเด้งกลับมาแถว $3,700 ได้ แต่ RSI รายวันราว 47 คือกลางๆ ไม่มีแรงส่งพอจะทะลุแนวต้าน $3,734–3,750 และวันพฤหัสฯ มี BoE, ECB และ BoJ ตัดสินดอกเบี้ยพร้อมกัน ซึ่งตลาดคาดว่าจะขึ้นดอกเบี้ย เป็นแรงกดทองได้อีกรอบ ส่วนต่างซื้อ-ขายทองแท่ง 200 บาท ทำให้การเข้าก่อนข่าวใหญ่ไม่คุ้มเสี่ยง จะเข้าเมื่อ Spot ยืนเหนือ $3,750 ได้",
+  "invalid_text": "มุมมองนี้ผิดถ้า Spot ขึ้นไปยืนเหนือ $3,750 ได้ (ทองแท่งราว 60,400) แปลว่าแรงขายหลัง Fed จบแล้ว รอต่อจะพลาดรอบขึ้น / ถ้าหลุด $3,630 (ราว 58,450) แปลว่าขาลงยังไม่จบ รอต่อได้ ของจะถูกลง",
   "drivers": [
     {
-      "sign": "minus",
-      "text": "Fed ขึ้นดอกเบี้ย 0.25% เป็น 4.00–4.25% เมื่อ 9 ธ.ค. และ dot plot (กราฟคาดการณ์ดอกเบี้ยของกรรมการ Fed) ชี้ว่าจะขึ้นต่ออีกในปี 2570 ทองเสียกำไรทั้งหมดที่ทำไว้ก่อนประกาศ (Kitco)"
-    },
-    {
-      "sign": "minus",
-      "text": "สัปดาห์นี้ ECB, BoE และ BoJ คาดว่าจะขึ้นดอกเบี้ยพร้อมกัน ดอกเบี้ยโลกขาขึ้นเป็นลบต่อทองที่ไม่ให้ผลตอบแทน (InvestingLive, Newsquawk)"
-    },
-    {
       "sign": "plus",
-      "text": "ค่าเงินบาทอ่อนลง 0.29% มาที่ 34.06 บาท/ดอลลาร์ ทำให้ทองไทยลงน้อยกว่าทองโลกเล็กน้อย"
+      "text": "ผลตอบแทนพันธบัตรสหรัฐ (US Treasury yield) ลงแรงช่วงต้นสัปดาห์ ช่วยให้ทองเด้งกลับมาแถว $3,700 หลังหลุดไปต่ำสุดราว $3,674"
+    },
+    {
+      "sign": "minus",
+      "text": "Fed ขึ้นดอกเบี้ย 0.25% สัปดาห์ก่อน (เป็น 4.00–4.25%) และดอลลาร์ยังแข็ง แนวโน้มใหญ่จึงยังเป็นขาลง"
+    },
+    {
+      "sign": "minus",
+      "text": "BoE, ECB และ BoJ ตัดสินดอกเบี้ยวันพฤหัสฯ ตลาดคาดว่าจะขึ้นดอกเบี้ยทั้งสามแห่ง ถ้าขึ้นพร้อมกันจะกดทองที่ไม่ให้ดอกเบี้ย"
     },
     {
       "sign": "flat",
-      "text": "FOREX.com มองโซน $3,590–3,627 เป็นแนวรับสำคัญ (จุดปิดต่ำสุดของปี + Fibonacci 61.8%) ยังไม่มีสัญญาณยืนยันว่าเป็นก้น"
+      "text": "เงินบาทแข็งขึ้นเล็กน้อย (33.97 จาก 34.06) ทำให้ทองไทยขึ้นแค่ 50 บาท ทั้งที่ทองโลกขึ้น 0.5%"
     }
   ],
   "calendar": [
     {
-      "when": "อ 20:30",
-      "what": "US PPI (เงินเฟ้อฝั่งผู้ผลิต) พ.ย.",
-      "note": "สูงกว่าคาด = กลัว Fed ขึ้นต่อ ทองมักลง",
-      "big": true
+      "when": "พ 14:00",
+      "what": "เงินเฟ้ออังกฤษ (UK CPI) เดือน พ.ย.",
+      "note": "สูงกว่าคาด = BoE ขึ้นดอกเบี้ยชัวร์ขึ้น กดทอง"
     },
     {
-      "when": "พ 20:30",
-      "what": "ยอดค้าปลีกสหรัฐ พ.ย. + Flash PMI",
-      "note": "คาดทรงตัว · ดีกว่าคาด = ดอลลาร์แข็ง ทองมักลง"
+      "when": "พ ค่ำ",
+      "what": "ยอดค้าปลีกสหรัฐ (US Retail Sales)",
+      "note": "แข็งกว่าคาด = ดอลลาร์แข็ง ทองมักลง"
     },
     {
       "when": "พฤ ค่ำ",
-      "what": "BoE + ECB ประกาศดอกเบี้ย · US Jobless Claims 20:30",
-      "note": "คาดขึ้นทั้งคู่ · ถ้าไม่ขึ้นหรือส่งสัญญาณพอแล้ว = บวกต่อทอง",
+      "what": "BoE และ ECB ตัดสินดอกเบี้ย",
+      "note": "ขึ้นดอกเบี้ยตามคาด = ทองถูกกด / คงดอกเบี้ย = ทองมีลุ้นเด้ง",
       "big": true
     },
     {
-      "when": "ศ กลางวัน",
-      "what": "BoJ ประกาศดอกเบี้ย + แถลงข่าว Ueda"
+      "when": "ศ เช้า",
+      "what": "BoJ ตัดสินดอกเบี้ยและแถลงข่าว"
     }
   ],
   "sources": [
     {
-      "label": "Kitco — Fed ขึ้นดอกเบี้ย 9 ธ.ค. 69",
-      "url": "https://kitco.com/news/article/2026-12-09/gold-prices-hit-wave-selling-fed-raises-rates-signals-two-more-hikes-2027"
-    },
-    {
-      "label": "FOREX.com — Gold short-term outlook (11 ธ.ค.)",
-      "url": "https://www.forex.com/en/news-and-analysis/gold-price-short-term-outlook-xau-usd-recovery-on-the-line-after-post-fed-selloff-12-11-2026/"
-    },
-    {
-      "label": "Fortune — Current price of gold, 14 ธ.ค.",
-      "url": "https://fortune.com/article/current-price-of-gold-12-14-2026/"
-    },
-    {
-      "label": "InvestingLive — สัปดาห์นี้: ยอดค้าปลีก + ธนาคารกลาง 3 แห่ง",
-      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
-    },
-    {
-      "label": "Newsquawk — Week in Focus 14–18 ธ.ค. 69",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+      "label": "gold-api.com — XAU",
+      "url": "https://api.gold-api.com/price/XAU"
     },
     {
       "label": "สมาคมค้าทองคำ",
       "url": "https://www.goldtraders.or.th/dailyprices"
     },
     {
-      "label": "gold-api.com — XAU",
-      "url": "https://api.gold-api.com/price/XAU"
+      "label": "Blockchain.News — Gold holds near $3,707 as RSI cools",
+      "url": "https://blockchain.news/news/20261215-price-prediction-xau-gold-holds-near-3707-as-rsi"
+    },
+    {
+      "label": "Mitrade — Gold slides below $3,700 ahead of PPI",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
+    },
+    {
+      "label": "Sensei — The Week Ahead, Dec 14–18",
+      "url": "https://www.sensei.news/p/the-week-ahead-december-14-to-18"
+    },
+    {
+      "label": "investingLive — US retail sales and three central bank decisions",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
     }
   ],
   "call": "wait",
-  "call_reason": "ทองยังค้างใต้ $3,700 หลัง Fed ขึ้นดอกเบี้ย รอผ่านธนาคารกลางพฤหัสฯ ก่อน เข้าเมื่อยืน $3,750",
+  "call_reason": "ทองแค่เด้งกลับมา $3,700 แรงยังไม่พอ รอผ่านธนาคารกลางพฤหัสฯ เข้าเมื่อยืน $3,750",
   "log": {
-    "date_display": "15 ธ.ค. 69",
-    "date_iso": "2026-12-15",
-    "actual_due_iso": "2026-12-18",
-    "actual_due_display": "18 ธ.ค. 69"
+    "date_display": "16 ธ.ค. 69",
+    "date_iso": "2026-12-16",
+    "actual_due_iso": "2026-12-21",
+    "actual_due_display": "21 ธ.ค. 69"
   }
 }
