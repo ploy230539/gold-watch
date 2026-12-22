@@ -1,60 +1,64 @@
 {
-  "stamp": "อัปเดต 21 ธ.ค. 69 · 09:40 น.",
-  "lede_h1": "ทองโลกนิ่งหลังแพ้สองสัปดาห์ติด แต่ทองไทยขยับขึ้นเพราะบาทอ่อน",
-  "lede_p": "Gold Spot อยู่ราว $3,653 แทบไม่เปลี่ยนจากปิดวันศุกร์ หลังเปิดเช้านี้เด้งไปถึงราว $3,675–3,685 แล้วย่อกลับ ทองแท่งไทยขายออก 59,300 บาท สูงกว่าเย็นวันศุกร์ 150 บาท ส่วนใหญ่มาจากค่าเงินบาทที่อ่อนลงมาที่ 34.20 ไม่ใช่ทองโลก ตลาดรอตัวเลข Core PCE คืนวันพุธเป็นตัวตัดสินทิศ",
+  "stamp": "อัปเดต 22 ธ.ค. 69 · 08:05 น.",
+  "lede_h1": "ทองโลกหลุดลงมายืนบนแนวรับสุดท้ายก่อน PCE คืนวันพุธ",
+  "lede_p": "Gold Spot อยู่ราว $3,615 ลดลงประมาณ 1% จากเช้าเมื่อวาน หลังตลาดเชื่อมากขึ้นว่า Fed จะขึ้นดอกเบี้ยเดือนมกราคม และดอลลาร์ยังแข็งใกล้จุดสูงสุดในรอบ 21 เดือน ทองแท่งไทยขายออก 59,100 บาท ต่ำกว่าเช้าเมื่อวาน 200 บาท ราคานี้เป็นรอบประกาศเย็นวาน (17:17 น.) ยังไม่สะท้อนการร่วงช่วงกลางคืนทั้งหมด รอบแรกเช้านี้จึงมีโอกาสปรับลงอีก",
   "spot": {
-    "value": 3652.76,
-    "delta_pct": -0.13,
-    "sub": "gold-api.com · เก็บ 09:39 น. (เวลาไทย) · เทียบปิดนิวยอร์กวันศุกร์ $3,657"
+    "value": 3615.2,
+    "delta_pct": -1.03,
+    "sub": "gold-api.com · เก็บ 08:00 น. (เวลาไทย) · เทียบเช้าเมื่อวาน $3,653 · ข่าวต่างประเทศรายงานช่วง $3,618–3,638 ซึ่งเก็บคนละเวลา"
   },
   "thb_bar": {
-    "sell": 59300,
-    "buy": 59100,
-    "delta": 150,
-    "sub": "สมาคมค้าทองคำ ประกาศครั้งที่ 3 · 09:38 น. · เทียบราคาล่าสุดที่บันทึกเย็นศุกร์ 59,150"
+    "sell": 59100,
+    "buy": 58900,
+    "delta": -200,
+    "sub": "สมาคมค้าทองคำ ประกาศครั้งที่ 16 · 21 ธ.ค. 17:17 น. (รอบเช้านี้ยังไม่ประกาศ) · เทียบเช้าเมื่อวาน 59,300"
   },
   "thb_orn": {
-    "sell": 60100,
-    "delta": null
+    "sell": 59900,
+    "delta": -200
   },
   "fx": {
-    "value": 34.2,
-    "delta_pct": 0.48,
-    "sub": "อ้างอิง ECB · 18 ธ.ค. 69 (ยังไม่อัปเดตหลังเสาร์-อาทิตย์)"
+    "value": 34.17,
+    "delta_pct": -0.09,
+    "sub": "อ้างอิง ECB · 21 ธ.ค. 69"
   },
   "levels": {
-    "resistance_usd": 3700,
-    "resistance_thb": 60050,
-    "support_usd_low": 3613,
-    "support_usd_high": 3627,
-    "support_thb": 58650
+    "resistance_usd": 3660,
+    "resistance_thb": 59850,
+    "support_usd_low": 3577,
+    "support_usd_high": 3600,
+    "support_thb": 58500
   },
   "rsi": null,
-  "read_text": "ยังรอ ทองโลกยังอยู่ในขาลงต่อเนื่องสองสัปดาห์ และตลาดให้โอกาส Fed ขึ้นดอกเบี้ยเดือนมกราคมเกิน 80% ราคาเช้านี้ทองไทยที่ขยับขึ้นมาจากบาทอ่อน ไม่ได้มาจากแรงซื้อทองจริง จึงยังไม่ใช่สัญญาณกลับตัว รอดู Core PCE (มาตรวัดเงินเฟ้อที่ Fed ใช้จริง) คืนวันพุธก่อน ถ้า Spot ยืนเหนือ $3,700 ได้ค่อยพิจารณาเข้า",
-  "invalid_text": "มุมมองนี้ผิดถ้า Spot ขึ้นไปยืนเหนือ $3,700 ได้ (ทองแท่งราว 60,050) แปลว่าแรงขายจบแล้ว รอต่อจะพลาดรอบเด้ง / ถ้าหลุด $3,613 (ราว 58,650) แปลว่าขาลงยังไปต่อ รอต่อได้ ของจะถูกลง",
+  "read_text": "ยังรอ ทองโลกลงต่อเป็นวันที่สามและกำลังทดสอบแนวรับ $3,600–3,615 ปัจจัยหลักยังไม่เปลี่ยน คือตลาดให้โอกาส Fed ขึ้นดอกเบี้ยเดือนมกราคมราว 83% และดอลลาร์แข็ง ทองแท่งไทยตอนนี้แพงกว่าราคาที่ควรเป็นตามทองโลกราว 1.2% เพราะยังใช้ราคาประกาศเมื่อวานเย็น ไม่ใช่จังหวะซื้อที่ดี ให้รอดู Core PCE (มาตรวัดเงินเฟ้อที่ Fed ใช้จริง) คืนวันพุธก่อน",
+  "invalid_text": "มุมมองนี้ผิดถ้า Spot กลับขึ้นไปยืนเหนือ $3,660 ได้ (ทองแท่งราว 59,850) แปลว่าแรงขายจบแล้ว รอต่อจะพลาดรอบเด้ง / ถ้าหลุด $3,577 (ราว 58,500) แปลว่าขาลงไปต่อ รอแล้วได้ของถูกลง",
   "drivers": [
     {
       "sign": "minus",
-      "text": "ธนาคารกลางญี่ปุ่น (BoJ) ขึ้นดอกเบี้ยเป็น 1.5% เมื่อวันศุกร์ ตอกย้ำกระแสคุมเงินเฟ้อทั่วโลก ทองร่วงต่ำกว่า $3,650 ระหว่างวันและปิดสัปดาห์ลงต่อเป็นสัปดาห์ที่สอง"
+      "text": "ตลาดให้โอกาส Fed ขึ้นดอกเบี้ยเดือนมกราคมราว 83% (CME FedWatch) และเจ้าหน้าที่ Fed ปรับคาดการณ์ดอกเบี้ยสิ้นปี 2027 ขึ้นเป็น 4.6% จาก 4.1% ดอกเบี้ยที่สูงขึ้นลดความน่าสนใจของทองซึ่งไม่ให้ดอกผล"
     },
     {
       "sign": "minus",
-      "text": "ตลาดให้โอกาส Fed ขึ้นดอกเบี้ยเดือนมกราคมเกิน 80% (CME FedWatch) ดอกเบี้ยสูงขึ้นทำให้การถือทองซึ่งไม่ให้ดอกผลน่าสนใจน้อยลง"
+      "text": "ดอลลาร์ยังอยู่ใกล้จุดสูงสุดในรอบ 21 เดือนที่ทำไว้สัปดาห์ก่อน ทองโลกลงราว 0.6–1% เมื่อวาน หลังร่วงเกือบ 2% ในสัปดาห์ก่อนหน้า"
     },
     {
-      "sign": "plus",
-      "text": "ค่าเงินบาทอ่อนลงจากราว 34.04 เป็น 34.20 บาทต่อดอลลาร์ ทองไทยจึงขึ้น 150 บาท ทั้งที่ทองโลกแทบไม่ขยับ"
+      "sign": "minus",
+      "text": "ทองโลกกำลังจะปิดปีแย่ที่สุดนับจากปี 2013 ราคาลดลงเกือบ 16% เทียบปีก่อน แรงขายเชิงเทรนด์ยังไม่หมด"
     },
     {
       "sign": "flat",
-      "text": "เช้าวันจันทร์ทองเด้งไปราว $3,675–3,685 ช่วงตลาดเอเชียเปิด แล้วย่อกลับมาราว $3,653 ตอน 09:40 น. สัปดาห์นี้มีวันหยุดคริสต์มาส สภาพคล่องบาง ราคาอาจเหวี่ยงแรงกว่าปกติ"
+      "text": "ค่าเงินบาทแทบไม่ขยับ (34.20 → 34.17) การลดลงของทองไทยวันนี้จึงมาจากทองโลกเกือบทั้งหมด ไม่ใช่ค่าเงิน"
+    },
+    {
+      "sign": "flat",
+      "text": "ราคาทองไทยยังเป็นรอบประกาศเมื่อวานเย็น 17:17 น. ส่วนต่างเหนือราคาที่ควรเป็น 1.16% ส่วนหนึ่งคือความล่าช้าของการประกาศ ไม่ใช่พรีเมียมจริง"
     }
   ],
   "calendar": [
     {
       "when": "พ. 23 ธ.ค. 20:30",
       "what": "US Core PCE (พ.ย.) + GDP ไตรมาส 3 ประมาณการครั้งที่ 3",
-      "note": "คาด Core PCE 3.3% · สูงกว่าคาด = ทองมักลง (หนุนให้ Fed ขึ้นดอกเบี้ย) · ต่ำกว่าคาด = ทองมีโอกาสเด้ง",
+      "note": "สูงกว่าคาด = ทองมักลง (หนุนให้ Fed ขึ้นดอกเบี้ย) · ต่ำกว่าคาด = ทองมีโอกาสเด้ง",
       "big": true
     },
     {
@@ -65,28 +69,28 @@
   ],
   "sources": [
     {
-      "label": "Kitco — Gold falls below $3,650 as BoJ hikes rates (18 ธ.ค.)",
-      "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar"
+      "label": "Kitco — Gold falls on hawkish Fed rate outlook ahead of US inflation data (21 ธ.ค.)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/gold-falls-hawkish-fed-rate-outlook-ahead-us-inflation-data"
     },
     {
-      "label": "FinanceFeeds — Spot gold falls 1.65% as BoJ lifts rates to 1.5%",
-      "url": "https://financefeeds.com/gold-price-today-spot-gold-falls-1-65-to-3651-as-boj-lifts-rates-to-1-5/"
+      "label": "USAGOLD — Gold slips to $3,638 as worst year since 2013 looms (21 ธ.ค.)",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-21-2026/"
     },
     {
-      "label": "Zawya — Gold heads for second weekly fall on hawkish Fed signals",
-      "url": "https://zawya.com/en/business/gold-heads-for-second-straight-weekly-fall-on-hawkish-fed-signals-dollar-strength-3051374"
+      "label": "Yahoo Finance — Gold prices down nearly 16% year over year (21 ธ.ค.)",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-21-2026-gold-prices-down-nearly-16-year-over-year-this-morning-122919276.html"
     },
     {
-      "label": "Eastern Herald — Gold price today, 21 Dec 2026",
-      "url": "https://easternherald.com/market/gold-price-today-december-21-2026/"
+      "label": "GoldSilver — Gold price outlook December 2026",
+      "url": "https://goldsilver.com/industry-news/article/gold-price-outlook-fed-decision/"
     },
     {
-      "label": "Lao Dong — ราคาทองช่วงเช้าวันจันทร์",
-      "url": "https://news.laodong.vn/tien-te-dau-tu/gia-vang-co-dau-hieu-hoi-phuc-trong-phien-giao-dich-dau-tuan-1820303.ldo"
+      "label": "Trading Economics — Gold",
+      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "label": "Forex.com — Gold short-term trade levels (11 ธ.ค.)",
-      "url": "https://www.forex.com/en/news-and-analysis/gold-price-short-term-outlook-xau-usd-recovery-on-the-line-after-post-fed-selloff-12-11-2026/"
+      "label": "BabyPips — XAU/USD strategy (30 พ.ย.)",
+      "url": "https://www.babypips.com/trading/premium-strategy-2026-11-30-xauusd-gold"
     },
     {
       "label": "สมาคมค้าทองคำ",
@@ -94,11 +98,11 @@
     }
   ],
   "call": "wait",
-  "call_reason": "ทองไทยขึ้นเพราะบาทอ่อน ไม่ใช่ทองโลก ขาลงยังไม่จบ รอ PCE คืนพุธ เข้าเมื่อยืน $3,700",
+  "call_reason": "ทองโลกลงต่อมาเกาะแนวรับ $3,600 ตลาดยังกลัว Fed ขึ้นดอกเบี้ย รอ PCE คืนพุธก่อน",
   "log": {
-    "date_display": "21 ธ.ค. 69",
-    "date_iso": "2026-12-21",
-    "actual_due_iso": "2026-12-24",
-    "actual_due_display": "24 ธ.ค. 69"
+    "date_display": "22 ธ.ค. 69",
+    "date_iso": "2026-12-22",
+    "actual_due_iso": "2026-12-25",
+    "actual_due_display": "25 ธ.ค. 69"
   }
 }
